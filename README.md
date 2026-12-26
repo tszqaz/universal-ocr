@@ -12,7 +12,7 @@ source venv/bin/activate          # Windows: venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-`pip install ddddocr` 会自带识别模型；`models/` 目录另附了一份模型文件备份，如需离线替换可复制到 `venv/lib/python3.x/site-packages/ddddocr/`。
+`pip install ddddocr` 会自带识别模型；`models/` 目录附带了 `common_det.onnx`、`common_old.onnx` 备份，默认识别模型 `common.onnx`（约 54 MB，超过网页单文件 25 MB 上限）放在 [Releases v1.0.0](https://github.com/tszqaz/universal-ocr/releases/tag/v1.0.0) 的附件里。需要离线替换时，把模型文件复制到 `venv/lib/python3.x/site-packages/ddddocr/` 即可。
 
 ## 启动
 
